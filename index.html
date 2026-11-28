@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="PUTERI NUR ADLINA BINTI SYAHRUL NIZAM">
+<meta name="description" content="Personal website of PUTERI NUR ADLINA BINTI SYAHRUL NIZAM, IMD318 individual project, UiTM.">
+<title>Home | ADLYNA</title>
+<link rel="icon" href="images/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.a11y-bar .wrap {
+  justify-content: space-between;
+}
+.marquee-box {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  margin-right: 1.5rem;
+}
+.marquee-text {
+  display: inline-block;
+  padding-left: 100%;
+  font: 500 .65rem var(--sans);
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--rose2);
+  animation: marqueeMove 14s linear infinite;
+}
+.marquee-box:hover .marquee-text {
+  animation-play-state: paused;
+}
+@keyframes marqueeMove {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+.size-controls {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  flex-shrink: 0;
+}
+
+.hero {
+  background: radial-gradient(circle at 86% 22%, rgba(251, 248, 244, .28) 0%, rgba(251, 248, 244, .28) 22%, transparent 22.5%),
+              linear-gradient(130deg, var(--rose3) 0%, var(--rose) 55%, var(--rose2) 100%);
+  padding: 5rem 0 5.4rem;
+  border-bottom: 1px solid var(--line);
+}
+.hero .caps {
+  color: var(--white);
+}
+.hero-script-title {
+  font-family: "Great Vibes", cursive !important;
+  font-weight: 400 !important;
+  font-size: clamp(3rem, 6.2vw, 4.4rem) !important;
+  line-height: 1.15 !important;
+  text-transform: none !important;
+  letter-spacing: .01em !important;
+  color: var(--white) !important;
+  margin-bottom: .6rem !important;
+  text-shadow: 0 2px 12px rgba(63, 69, 46, .12);
+}
+.hero p {
+  color: rgba(251, 248, 244, .95);
+}
+.hero #clock {
+  color: var(--slate2);
+  background: var(--white);
+  border: 1px solid rgba(251, 248, 244, .65);
+}
+.hero .btn {
+  background: var(--slate);
+  color: var(--white);
+  border: 1px solid var(--slate);
+  box-shadow: 0 8px 20px rgba(63, 69, 46, .18);
+}
+.hero .btn:hover {
+  background: var(--slate2);
+  border-color: var(--slate2);
+}
+.hero .btn-outline {
+  background: rgba(251, 248, 244, .2);
+  color: var(--white);
+  border: 1px solid var(--white);
+}
+.hero .btn-outline:hover {
+  background: var(--white);
+  color: var(--slate2);
+}
+
+.squares-band {
+  background: var(--cream);
+  padding: 4.2rem 0 4.8rem;
+  border-top: 1px solid var(--line);
+}
+.squares-head {
+  text-align: center;
+  margin-bottom: 2.8rem;
+}
+.squares-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: .8rem;
+  font: 500 .56rem var(--sans);
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  color: var(--rose3);
+  margin-bottom: .45rem;
+}
+.squares-kicker::before,
+.squares-kicker::after {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--rose3);
+  opacity: .55;
+}
+.squares-head h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2rem, 3.8vw, 2.75rem);
+  color: var(--slate2);
+  letter-spacing: .02em;
+  line-height: 1.15;
+}
+.squares-head h2 .script-accent {
+  font-family: "Great Vibes", cursive;
+  font-size: 1.28em;
+  color: var(--rose3);
+  font-weight: 400;
+  padding-right: .15rem;
+}
+.squares-head h2 em {
+  font-style: italic;
+  font-weight: 500;
+}
+
+.squares-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6rem;
+  max-width: 860px;
+  margin: 0 auto;
+}
+.sq-card {
+  aspect-ratio: 1 / 1;
+  padding: 1.1rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 12px 28px rgba(63, 69, 46, .08);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.sq-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(176, 125, 122, .22);
+}
+
+.sq-pink {
+  background: var(--rose2);
+}
+.sq-pink .sq-inner {
+  background: var(--rose);
+  color: var(--white);
+}
+
+.sq-white {
+  background: var(--white);
+  border: 1px solid var(--rose2);
+}
+.sq-white .sq-inner {
+  background: var(--rose-soft);
+  color: var(--rose3);
+}
+
+.sq-inner {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: .9rem;
+  position: relative;
+  overflow: hidden;
+  transition: transform .3s ease;
+}
+.sq-card:hover .sq-inner {
+  transform: scale(.97);
+}
+.sq-hand {
+  font: 600 clamp(1.35rem, 2.2vw, 1.65rem)/1 "Caveat", cursive;
+  margin-bottom: .15rem;
+  opacity: .95;
+}
+.sq-serif {
+  font: 600 clamp(1.25rem, 2.1vw, 1.6rem)/1.05 var(--serif);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.sq-white .sq-serif {
+  color: var(--slate2);
+}
+.sq-sub {
+  font: 400 .54rem var(--sans);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  margin-top: .45rem;
+  opacity: .88;
+}
+.sq-white .sq-sub {
+  color: var(--muted);
+}
+
+.sq-cta {
+  margin-top: .85rem;
+  display: inline-block;
+  font: 500 .52rem var(--sans);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  padding: .34rem .88rem;
+  border-radius: 99px;
+  border: 1px solid currentColor;
+  opacity: .9;
+  transition: background .25s ease, color .25s ease, border-color .25s ease;
+}
+.sq-pink:hover .sq-cta {
+  background: var(--white);
+  color: var(--rose3);
+  border-color: var(--white);
+}
+.sq-white:hover .sq-cta {
+  background: var(--slate);
+  color: var(--white);
+  border-color: var(--slate);
+}
+
+.butterfly-accent {
+  position: absolute;
+  right: 10px;
+  bottom: 8px;
+  width: 26px;
+  opacity: .85;
+  pointer-events: none;
+}
+
+@media (max-width: 760px) {
+  .squares-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 480px;
+  }
+}
+@media (max-width: 480px) {
+  .squares-grid {
+    grid-template-columns: 1fr;
+    max-width: 260px;
+  }
+}
+</style>
+</head>
+<body id="top">
+
+<div class="a11y-bar" role="region" aria-label="Accessibility controls">
+  <div class="wrap">
+    <div class="marquee-box">
+      <span class="marquee-text">Welcome to My Website</span>
+    </div>
+    <div class="size-controls">
+      <span>Text Size:</span>
+      <button type="button" onclick="setSize(14)">A-</button>
+      <button type="button" onclick="setSize(16)">A</button>
+      <button type="button" onclick="setSize(18)">A+</button>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+<div class="wrap">
+  <a class="logo" href="index.html">ADLYNA</a>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="biodata.html">Biodata</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="family.html">Family</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <figure class="card-photo">
+        <img src="puteri.jpeg" alt="Portrait of Puteri Nur Adlina" onerror="this.style.display='none'">
+      </figure>
+      <div>
+        <span class="caps" id="greeting">Welcome</span>
+        <h1 class="hero-script-title">Puteri Adlyna</h1>
+        <p>A personal space sharing my journey, education, and stories &mdash; handcrafted for my <abbr title="Introduction to Web Content Management and Design">IMD318</abbr> individual project at <abbr title="Universiti Teknologi MARA">UiTM</abbr>.</p>
+        <div style="margin-bottom: 1.6rem;">
+          <span id="clock"></span>
+        </div>
+        <a class="btn" href="biodata.html">Get to Know Me</a>
+        <a class="btn-outline" href="#explore">Explore</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="squares-band" id="explore">
+    <div class="wrap">
+      <div class="squares-head">
+        <span class="squares-kicker">Chapters</span>
+        <h2><span class="script-accent">Explore More</span> <em>About Me</em></h2>
+      </div>
+
+      <div class="squares-grid">
+        <a class="sq-card sq-pink" href="biodata.html">
+          <div class="sq-inner">
+            <span class="sq-hand">get to know</span>
+            <span class="sq-serif">BIODATA</span>
+            <span class="sq-sub">Profile &amp; Hobbies</span>
+            <span class="sq-cta">Read More &rarr;</span>
+          </div>
+        </a>
+
+        <a class="sq-card sq-white" href="experience.html">
+          <div class="sq-inner">
+            <span class="sq-hand">my proudest</span>
+            <span class="sq-serif">EXPERIENCE</span>
+            <span class="sq-sub">Awards &amp; Intern</span>
+            <span class="sq-cta">Read More &rarr;</span>
+          </div>
+        </a>
+
+        <a class="sq-card sq-pink" href="education.html">
+          <div class="sq-inner">
+            <span class="sq-hand">academic</span>
+            <span class="sq-serif">EDUCATION</span>
+            <span class="sq-sub">School to UiTM</span>
+            <span class="sq-cta">Read More &rarr;</span>
+          </div>
+        </a>
+
+        <a class="sq-card sq-white" href="family.html">
+          <div class="sq-inner">
+            <span class="sq-hand">cherished</span>
+            <span class="sq-serif">FAMILY</span>
+            <span class="sq-sub">Loved Ones</span>
+            <span class="sq-cta">Read More &rarr;</span>
+          </div>
+        </a>
+
+        <a class="sq-card sq-pink" href="gallery.html">
+          <div class="sq-inner">
+            <span class="sq-hand">captured</span>
+            <span class="sq-serif">GALLERY</span>
+            <span class="sq-sub">Moments &amp; Memories</span>
+            <span class="sq-cta">View Gallery &rarr;</span>
+            <svg class="butterfly-accent" viewBox="0 0 40 36" aria-hidden="true">
+              <path d="M20,18 C12,6 2,8 5,18 C2,26 12,30 20,20 Z" fill="#FBF8F4" opacity=".9"/>
+              <path d="M20,18 C28,6 38,8 35,18 C38,26 28,30 20,20 Z" fill="#FBF8F4" opacity=".9"/>
+              <line x1="20" y1="10" x2="20" y2="26" stroke="#B07D7A" stroke-width="1.5"/>
+            </svg>
+          </div>
+        </a>
+
+        <a class="sq-card sq-white" href="contact.html">
+          <div class="sq-inner">
+            <span class="sq-hand">get in touch</span>
+            <span class="sq-serif">CONTACT</span>
+            <span class="sq-sub">Message &amp; Email</span>
+            <span class="sq-cta">Contact Me &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+<div class="wrap">
+  <ol class="sitemap" aria-label="Site Map">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="biodata.html">Biodata</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ol>
+
+  <div class="legal">
+    <p>&copy; 2026<sup>&reg;</sup> <strong>PUTERI NUR ADLINA BINTI SYAHRUL NIZAM</strong> (UiTM ID: 2024218996) &middot; <a href="mailto:2024218996@student.uitm.edu.my">2024218996@student.uitm.edu.my</a></p>
+    <p>Prepared for IMD318 &middot; Created &amp; Updated: <time datetime="2026-11-16">16<sup>th</sup> November 2026</time> &middot; <a href="#top">Back to Top &uarr;</a></p>
+  </div>
+</div>
+</footer>
+
+<script>
+function setSize(px){
+  document.documentElement.style.fontSize = px + 'px';
+}
+
+(function(){
+  var h = new Date().getHours();
+  document.getElementById('greeting').textContent = h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening';
+
+  var c = document.getElementById('clock');
+  function tick(){
+    var d = new Date();
+    c.textContent = d.toLocaleDateString('en-MY', {weekday:'long', day:'numeric', month:'long', year:'numeric'}) + ' \u00B7 ' + d.toLocaleTimeString('en-MY');
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
