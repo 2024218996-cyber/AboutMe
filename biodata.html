@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="PUTERI NUR ADLINA BINTI SYAHRUL NIZAM">
+<meta name="description" content="Biodata of PUTERI NUR ADLINA BINTI SYAHRUL NIZAM, IMD318 individual project, UiTM.">
+<title>Biodata | ADLYNA</title>
+<link rel="icon" href="images/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<div class="a11y-bar" role="region" aria-label="Accessibility controls">
+  <div class="wrap">
+    <div class="marquee-box">
+      <span class="marquee-text">Welcome to My Website</span>
+    </div>
+    <div class="size-controls">
+      <span>Text Size:</span>
+      <button type="button" onclick="setSize(14)">A-</button>
+      <button type="button" onclick="setSize(16)">A</button>
+      <button type="button" onclick="setSize(18)">A+</button>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+<div class="wrap">
+  <a class="logo" href="index.html">ADLYNA</a>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="biodata.html" aria-current="page">Biodata</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="family.html">Family</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+</header>
+
+<main>
+  <section class="bio-hero-scrap" id="details">
+    <div class="wrap">
+      <div class="bio-hero-grid">
+        <figure class="bio-polaroid">
+          <img src="ad.jpeg" alt="Portrait of Puteri Nur Adlina" usemap="#portraitmap" width="300" height="400" onerror="this.style.display='none'">
+          <map name="portraitmap">
+            <area shape="rect" coords="0,0,300,220" href="#favorites" alt="Things That I Love" title="Jump to Things That I Love">
+            <area shape="rect" coords="0,221,300,400" href="#playlist" alt="Favourite Playlist" title="Jump to Favourite Playlist">
+          </map>
+          <figcaption>Puteri Adlyna</figcaption>
+        </figure>
+
+        <div class="bio-paper-card">
+          <svg class="bio-paperclip" viewBox="0 0 40 80" aria-hidden="true">
+            <path d="M14,22 L14,56 A8,8 0 0,0 30,56 L30,16 A11,11 0 0,0 8,16 L8,58 A14,14 0 0,0 36,58 L36,24" fill="none" stroke="#8F8A84" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+
+          <span class="bio-kicker">Personal Profile &middot; <abbr title="Introduction to Web Content Management and Design">IMD318</abbr></span>
+          <h1><em>My</em> Biodata</h1>
+
+          <ul class="bio-rubric-list">
+            <li><strong>Full Name</strong> Puteri Nur Adlina Binti Syahrul Nizam</li>
+            <li><strong>Nickname</strong> Adlyna</li>
+            <li><strong>Date of Birth</strong> 4 June 2006</li>
+            <li><strong>Hometown</strong> Petaling Jaya, Selangor</li>
+            <li><strong>Phone</strong> 0193897885</li>
+            <li><strong>Email</strong> <a href="mailto:2024218996@student.uitm.edu.my">2024218996@student.uitm.edu.my</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bio-editorial-body">
+    <div class="wrap">
+      <div class="ed-sec-head" id="favorites">
+        <span>Daily Interests</span>
+        <h2><em>- Things</em> That I Love -</h2>
+      </div>
+
+      <div class="love-coverflow-band" aria-label="Things That I Love Polaroid Showcase">
+        <button type="button" class="cf-arrow cf-prev" onclick="moveFavorite(-1)" aria-label="Previous Favourite">
+          <svg width="26" height="48" viewBox="0 0 26 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 4 4 24 22 44"/>
+          </svg>
+        </button>
+
+        <div class="cf-stage" id="favoriteStage">
+          <article class="cf-card" onclick="selectFavorite(0)">
+            <img src="travelling.jpeg" alt="Travelling" onerror="this.style.display='none'">
+            <span class="cf-title">Travelling</span>
+            <span class="cf-desc">Travelling to new cities.</span>
+          </article>
+
+          <article class="cf-card" onclick="selectFavorite(1)">
+            <img src="beach.jpeg" alt="Beach Days" onerror="this.style.display='none'">
+            <span class="cf-title">Beach Days</span>
+            <span class="cf-desc">Enjoying the breeze and peaceful sound of the waves.</span>
+          </article>
+
+          <article class="cf-card" onclick="selectFavorite(2)">
+            <img src="cafe.jpeg" alt="Caf&eacute; Hopping" onerror="this.style.display='none'">
+            <span class="cf-title">Caf&eacute; Hopping</span>
+            <span class="cf-desc">Discovering cozy corners, warm pastries, and peaceful weekend spots.</span>
+          </article>
+
+          <article class="cf-card" onclick="selectFavorite(3)">
+            <video controls preload="metadata" poster="movie-poster.jpeg">
+              <source src="kudrat.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <span class="cf-title">Watch Movie</span>
+            <span class="cf-desc">Unwinding with captivating stories and cozy film nights.</span>
+          </article>
+        </div>
+
+        <button type="button" class="cf-arrow cf-next" onclick="moveFavorite(1)" aria-label="Next Favourite">
+          <svg width="26" height="48" viewBox="0 0 26 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="4 4 22 24 4 44"/>
+          </svg>
+        </button>
+
+        <div class="cf-footer-bar" id="favoriteDots" aria-label="Favourite slide indicators"></div>
+      </div>
+
+      <section class="vinyl-playlist-band" id="playlist">
+        <div class="vp-inner-box">
+          <div class="vp-grid">
+            <div class="vp-left">
+              <div class="vinyl-disc" aria-hidden="true">
+                <div class="vinyl-hole"></div>
+              </div>
+              <span class="vp-kicker">On Repeat</span>
+              <h3>My Playlist</h3>
+              <p>The songs that keep me company. Press play and listen.</p>
+            </div>
+
+            <div class="vp-tracks-frame">
+              <iframe class="spotify-compact-card" src="https://open.spotify.com/embed/track/7vokkLgTYkd15cWSZ0lTp5?utm_source=generator&theme=0" title="Spotify Track 1" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+              <iframe class="spotify-compact-card" src="https://open.spotify.com/embed/track/7ujApz6iFP3PmKIDGcaGbe?utm_source=generator&theme=0" title="Spotify Track 2" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+              <iframe class="spotify-compact-card" src="https://open.spotify.com/embed/track/0bRe89hpGtzy6hlYjpqENa?utm_source=generator&theme=0" title="Spotify Track 3" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="motto-panel">
+        <small>Personal Philosophy</small>
+        <blockquote>
+          <pre style="font-family: inherit; white-space: pre-wrap; margin: 0; font-style: italic;">&ldquo;Living quietly, learning daily,
+and growing with purpose.&rdquo;</pre>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+<div class="wrap">
+  <ol class="sitemap" aria-label="Site Map">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="biodata.html">Biodata</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="education.html">Education</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ol>
+
+  <div class="legal">
+    <p>&copy; 2026<sup>&reg;</sup> <strong>PUTERI NUR ADLINA BINTI SYAHRUL NIZAM</strong> (UiTM ID: 2024218996) &middot; <a href="mailto:2024218996@student.uitm.edu.my">2024218996@student.uitm.edu.my</a></p>
+    <p>Prepared for IMD318 &middot; Created &amp; Updated: <time datetime="2026-11-16">16<sup>th</sup> November 2026</time> &middot; <a href="#top">Back to Top &uarr;</a></p>
+  </div>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
